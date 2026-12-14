@@ -37,10 +37,7 @@ rm -f build/contributors.asciidoc.tmp
 theme_args=()
 if [ -f /usr/share/fonts/truetype/openmoji/OpenMoji-black-glyf.ttf ]; then
   # Lets chapter emoji render in the PDF (installed in CI via fonts-noto-emoji).
-  # GEM_FONTS_DIR keeps the bundled asciidoctor-pdf fonts (Noto Serif etc.)
-  # registered while adding the emoji font directory.
-  theme_args=(-a pdf-theme=theme/book-theme.yml
-              -a pdf-fontsdir="/usr/share/fonts/truetype/openmoji,GEM_FONTS_DIR")
+  theme_args=(-a pdf-theme=theme/book-theme.yml)
 fi
 
 out="${2:-}"
