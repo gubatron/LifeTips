@@ -1,0 +1,8 @@
+extends: default
+font:
+  catalog:
+    merge: true
+    OpenMoji: /usr/share/fonts/truetype/openmoji/OpenMoji-black-glyf.ttf
+  fallbacks:
+    - M+ 1mn
+    - OpenMoji

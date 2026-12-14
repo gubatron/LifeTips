@@ -1,0 +1,23 @@
+= Life Tips
+Angel León
+:doctype: book
+:toc:
+:toclevels: 2
+:front-cover-image: image:cover.jpg[]
+:imagesdir: .
+
+include::build/time.asciidoc[]
+
+include::build/body.asciidoc[]
+
+include::build/mind.asciidoc[]
+
+include::build/money.asciidoc[]
+
+include::build/work.asciidoc[]
+
+include::build/people.asciidoc[]
+
+== ✍️ Contributors
+
+include::build/contributors.asciidoc[]
