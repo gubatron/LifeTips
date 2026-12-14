@@ -1,0 +1,8 @@
+extends: default
+font:
+  catalog:
+    Noto Emoji:
+      normal: /usr/share/fonts/truetype/noto/NotoEmoji-Regular.ttf
+  fallbacks:
+    - M+ 1mn
+    - Noto Emoji
