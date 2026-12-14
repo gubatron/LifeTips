@@ -1,0 +1,54 @@
+name: Build book (PDF & EPUB)
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '**.asciidoc'
+      - 'cover.jpg'
+      - 'book.asciidoc'
+      - 'theme/**'
+      - 'scripts/**'
+      - '.github/workflows/book.yml'
+  pull_request:
+    paths:
+      - '**.asciidoc'
+      - 'cover.jpg'
+      - 'book.asciidoc'
+      - 'theme/**'
+      - 'scripts/**'
+      - '.github/workflows/book.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install Asciidoctor and emoji font
+        run: |
+          gem install asciidoctor-pdf asciidoctor-epub3 --no-document
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-emoji
+
+      - name: Build PDF and EPUB
+        run: bash scripts/build-book.sh both
+
+      - name: Upload book artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: lifetips-book
+          path: |
+            build/LifeTips.pdf
+            build/LifeTips.epub
+          if-no-files-found: error
