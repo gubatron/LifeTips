@@ -35,7 +35,7 @@ sed -e '/^=== ✍️ Contributors$/d' build/contributors.asciidoc.tmp > build/co
 rm -f build/contributors.asciidoc.tmp
 
 theme_args=()
-if [ -f /usr/share/fonts/truetype/noto/NotoEmoji-Regular.ttf ]; then
+if [ -f /usr/share/fonts/truetype/openmoji/OpenMoji-black-glyf.ttf ]; then
   # Lets chapter emoji render in the PDF (installed in CI via fonts-noto-emoji).
   theme_args=(-a pdf-theme=theme/book-theme.yml)
 fi
