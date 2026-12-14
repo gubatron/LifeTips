@@ -38,8 +38,8 @@ jobs:
       - name: Install Asciidoctor and emoji font
         run: |
           gem install asciidoctor-pdf asciidoctor-epub3 --no-document
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-emoji
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo curl -fsSL -o /usr/share/fonts/truetype/noto/NotoEmoji-Regular.ttf https://github.com/notofonts/noto-emoji/raw/main/fonts/NotoEmoji-Regular.ttf
 
       - name: Build PDF and EPUB
         run: bash scripts/build-book.sh both
