@@ -23,9 +23,15 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: book-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # to publish the rolling book release on master
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -52,3 +58,25 @@ jobs:
             build/LifeTips.pdf
             build/LifeTips.epub
           if-no-files-found: error
+
+      - name: Publish rolling book release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: book-latest
+        run: |
+          # Move the tag to this commit, then refresh the release assets in place
+          # so the download links never break.
+          git tag -f "$TAG" "$GITHUB_SHA"
+          git push -f origin "refs/tags/$TAG"
+          notes="PDF and EPUB built from ${GITHUB_SHA::7} on $(date -u +%Y-%m-%d).
+
+          Stable links:
+          - https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/LifeTips.pdf
+          - https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/LifeTips.epub"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "LifeTips book (latest build)" --notes "$notes" --latest
+          else
+            gh release create "$TAG" --title "LifeTips book (latest build)" --notes "$notes" --latest
+          fi
+          gh release upload "$TAG" build/LifeTips.pdf build/LifeTips.epub --clobber

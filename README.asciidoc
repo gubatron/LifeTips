@@ -23,6 +23,12 @@ Life doesn't need to be that hard if you follow sound principles and act based o
 
 This is for you Nicole, Sarah and Desmond.
 
+== Download the Book
+
+The latest build of the whole book is published on every change:
+https://github.com/gubatron/LifeTips/releases/latest/download/LifeTips.pdf[PDF] ·
+https://github.com/gubatron/LifeTips/releases/latest/download/LifeTips.epub[EPUB]
+
 == Book Structure
 
 Life Tips have been categorized for what I consider to be the most important aspects of life.
