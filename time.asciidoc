@@ -97,7 +97,7 @@ Also try living days without a plan, just go out and serendipity can sometimes l
 [%breakable]
 == If you spend your time on others, make sure it's worth it
 
-image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile as one passes a hammer to the other on a stepladder.", width=480, align=center]
+image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile at each other while painting a wall with rollers.", width=480, align=center]
 
 Spend your time with people that have potential to grow or help you grow.
 
