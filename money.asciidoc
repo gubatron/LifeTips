@@ -5,7 +5,11 @@ xref:time.asciidoc[⌛ TIME] - xref:body.asciidoc[💪 BODY] - xref:mind.asciido
 '''
 
 
+[%breakable]
 == Do not spend more than you make
+
+image::illustrations/money/money-spend-within-your-means.jpg["A person removes a shopping bag from a scale that balances purchases against a pay envelope.", width=560, align=center]
+
 If you need to spend more, make sure you really need to spend that much.
 
 Try spending only on the things you absolutely need.
@@ -16,22 +20,38 @@ If you're only spending on essentials and you're spending more than you make, ma
 
 You can make more money by acquiring more valuable skills, by trading goods/stocks/currencies/other people's services.
 
+[%breakable]
 == Track your income and spending
+
+image::illustrations/money/money-track-income-and-spending.jpg["A woman sorts receipts into two baskets beside an open ledger and a curious cat.", width=560, align=center]
+
 When you're getting started with money, try having a simple spreadsheet to track every dollar that comes in and out of your net worth.
 
 This will help you understand the value of your money and time and it will help you realize what you really need and what expenses can be removed from your monthly budget.
 
+[%breakable]
 == Save to cover your expenses in case of emergency, invest to grow your net worth
+
+image::illustrations/money/money-save-and-invest.jpg["A person plants seeds in a pot by the rainy window, with an umbrella ready by the door.", width=560, align=center]
+
 Save so you can have your monthly costs covered for a year or even two (depending on your risk tolerance), any more money you make that you don't need should be allocated across your portfolio on different risk levels, more on this with the next tip.
 
 When you put money in the bank it will be immediately be put to use by the bank, they will loan it or invest it while they will give you very little interest if you are lucky, your cash is a liability for the bank.
 
+[%breakable]
 == Make sure you are insured
+
+image::illustrations/money/money-insurance.jpg["A man and dog shelter under an umbrella as water spills from a drainpipe.", width=560, align=center]
+
 This helps with the previous advice in keeping you safe. Insurance will protect you in the event of medical emergencies so you won't have to decimate your savings.
 
 Insurance tools can also be used to grow money tax free, learn about life insurance investment funds from which you can borrow against so that this is not considered taxable income.
 
+[%breakable]
 == Diversify your investments (and income sources)
+
+image::illustrations/money/money-diversify.jpg["A gardener divides potted plants among separate baskets instead of overloading one wheelbarrow.", width=560, align=center]
+
 
 Spread your capital in buckets:
 
@@ -52,11 +72,19 @@ When looking at the fund's return, subtract the yearly fund fees and try to stay
 
 Cherry picking stocks is never a good idea unless you have an informational edge (without using insider info which is illegal) or exceptional understanding of that which you're investing in, you should know how to read financial statements and understand markets and the fundamentals of the company, who are behind it, their vision for the next years when it comes to picking single stocks.
 
+[%breakable]
 == Understand how compound interest works
+
+image::illustrations/money/money-compound-interest.jpg["A snowball grows as it rolls down a hill while a person watches from behind a fence.", width=560, align=center]
+
 
 For both borrowing and investing.
 
+[%breakable]
 == Avoid debt, however it can be a great tool under the right conditions
+
+image::illustrations/money/money-think-about-debt.jpg["A person compares a short bridge over a gap with a much bigger ramp.", width=560, align=center]
+
 Avoid debt unless it's absolutely necessary or you have 10x the collateral to pay it back.
 
 If you will borrow money you must make sure you're paying the right amount of interest for the risk you represent, which should be low if you have 10x the collateral to pay it back.
@@ -75,7 +103,11 @@ Inflationary periods will make your real interest rate lower than your nominal r
 
 Try to live debt free, you might sleep better at night.
 
+[%breakable]
 == Do not invest unless you're willing to lose 100% of that capital
+
+image::illustrations/money/money-know-what-you-can-lose.jpg["A person weighs what to do with a small bag of coins while groceries sit on the table.", width=560, align=center]
+
 
 Do not invest vital savings. Do not invest money you or your family will need.
 
@@ -83,17 +115,29 @@ Do not get in debt you can't repay to invest.
 
 You must be able to burn the money you're about to invest and be fine with that. This will remove emotions like fear and greed from your investment strategy and you will be able to follow through with it despite possible temporary crashes or bear cycles, as well as being able to get out of your investment position once your initial target has been met and not lose it because of greed.
 
+[%breakable]
 == Do not lend money to friends, do not borrow money from friends
+
+image::illustrations/money/money-friends-and-loans.jpg["Two friends pour coffee and slide an unopened envelope back across the table.", width=560, align=center]
+
 
 If you lend money to friends, even if you make them sign a contract, in my experience most friends never pay back. You better get ready to lose that money or lose the friendship.
 
 The same also happens with family, learn to say no, ask them if they tried getting a credit line at the bank.
 
+[%breakable]
 == Do not use your credit card as a loan
+
+image::illustrations/money/money-credit-is-not-a-loan.jpg["A shopper pauses before handing over a card and looks down at an open wallet.", width=560, align=center]
+
 
 Credit card interests are the highest and you will probably be in debt for years.
 
+[%breakable]
 == Use your credit card as a debit card
+
+image::illustrations/money/money-plan-card-spending.jpg["A shopper checks a receipt next to a plain card and a budget notebook.", width=560, align=center]
+
 
 Always pay in FULL the monthly credit card balance. Remember the first tip, don't spend more than what you make, much less with a credit card carrying a high interest rate.
 
@@ -105,19 +149,31 @@ Use your credit card just for its convenience and pay it in full so you start ge
 
 A credit card is not free money, it's actually very expensive money.
 
+[%breakable]
 == Do not use credit cards with yearly fees
+
+image::illustrations/money/money-check-card-fees.jpg["A shopper peers through a magnifier at the details on a leaflet beside a payment card.", width=560, align=center]
+
 
 Credit cards are very competitive, usually credit cards with fees present very attractive options, but you must do the math on how much you have to spend in order to get the benefits and most often you realize that it's cheaper to get these by yourself.
 
 There are credit cards with cash back rewards or e-commerce credits, it's great to use these for bigger payments like taxes or insurance claims, just make sure you pay back the debt right away and leave a zero balance.
 
+[%breakable]
 == Stand strong before you can help others, not when you are still crawling
+
+image::illustrations/money/money-get-on-steady-footing.jpg["A hiker on firm ground reaches out to help someone up a low bank.", width=560, align=center]
+
 
 If you need to help family or friends, only do so if you can lose 100% of that money without putting a risk to your livelihood.
 
 If this person keeps asking for your money make sure this person is worth helping and that they're not taking advantage of you.
 
+[%breakable]
 == Be humble, do not flex/brag about your wealth, keep your wealth to yourself
+
+image::illustrations/money/money-keep-wealth-private.jpg["A person closes a plain wallet on a park bench while a peacock fans its feathers nearby.", width=560, align=center]
+
 
 Showing off wealth only attracts bad things, people asking for handouts, thieves, kidnappers, lawsuits, and envy.
 
@@ -135,17 +191,29 @@ Don't treat others with less money any differently, money is just a very useful 
 
 Live with as little as you need, keep the rest of your wealth privately invested, if you make millions nobody needs to know.
 
+[%breakable]
 == Don't let fear or greed cloud your judgment
+
+image::illustrations/money/money-fear-and-greed.jpg["A person pauses with a pencil beside a pair of uneven scales.", width=560, align=center]
+
 
 Stick to your investment strategies and goals but revise them periodically, market conditions change.
 
+[%breakable]
 == Make sure there's liquidity
+
+image::illustrations/money/money-keep-liquidity.jpg["A person reaches for a jar high on a shelf while a small dish sits within reach.", width=560, align=center]
+
 
 When investing into stock, crypto, ETFs, make sure you check what the daily volume in trading is, do not get into funds with "shallow liquidity", you could become a bag holder and have nobody to sell a worthless asset to.
 
 Also you want to make sure that there is some cost associated to the trading of the asset, otherwise all trading activity could be faked by a single malicious actor that manipulates the price through wash trading.
 
+[%breakable]
 == Do not invest in what you cannot fully understand
+
+image::illustrations/money/money-understand-before-investing.jpg["A person examines visible gears in a small wooden machine before reaching for a wallet.", width=560, align=center]
+
 
 Do not invest because everybody else is doing it, for fear of missing out (FOMO), this usually means you're at the top of the cycle and you're about to lose your investment.
 
@@ -153,33 +221,57 @@ You want to understand better than the rest what you're investing into, when thi
 
 Markets are zero sum games, somebody's win is always coming out of somebody else's pockets.
 
+[%breakable]
 == Keep track of your investment costs
+
+image::illustrations/money/money-track-investment-costs.jpg["A long row of receipts curls around a desk lamp as a person sorts them.", width=560, align=center]
+
 
 Always pay attention to how much you lose in trading commissions, tax liabilities, management fees.
 
+[%breakable]
 == Do not live a lifestyle you can't afford to impress others
+
+image::illustrations/money/money-avoid-living-to-impress.jpg["A person watches from a café as someone struggles past with a tall pile of shopping bags.", width=560, align=center]
+
 
 Less is more, people don't give a shit.
 
+[%breakable]
 == Time in the market > Timing the market
+
+image::illustrations/money/money-time-in-the-market.jpg["One gardener tends a row of plants while another checks a watch beside a seedling.", width=560, align=center]
+
 
 If you try to time the market, meaning guessing by the graph that this must be the bottom, or this must be the top YOU WILL LOSE.
 
 No investor can always do this, you might get lucky a few times, but most often markets are not rational, they're emotional and they can be heavily manipulated by whale investors that dictate the cycle.
 
+[%breakable]
 == Accumulate when there's excesive fear, take profits when there's excesive greed
+
+image::illustrations/money/money-resist-the-rush.jpg["A shopper reads a small checklist as a crowd hurries by in both directions.", width=560, align=center]
+
 
 If you are afraid and you want to get out of your position at a loss, it probably means you've invested more than you should've.
 
 You should be able to weather bad storms and market winters if necessary, you can only do so with money you don't need, it will just sit there and you won't care, and when everybody is crying that they lost their house or got their leveraged positions liquidated you'll be laughing all the way through and perhaps accumulating more to lower your average cost.
 
+[%breakable]
 == Make sure to have a good accountant to save on taxes
+
+image::illustrations/money/money-work-with-an-accountant.jpg["An accountant and a business owner look over a folder overflowing with receipts.", width=560, align=center]
+
 
 A good accountant will also be a teacher when you're getting started with money management. Talk to your accountant and learn as much as you can about the tax code and how to avoid paying taxes as much as possible.
 
 Avoiding taxes is not the same as evading taxes. Avoiding taxes is using the tax code rules to your benefit.
 
+[%breakable]
 == Have a personal company and offset as many expenses as possible
+
+image::illustrations/money/money-separate-business-records.jpg["Two people sort household receipts and work supplies into separate boxes.", width=560, align=center]
+
 
 One of the smartest financial moves you can make is to create a **personal company**. By doing so, you can **legitimately offset** a wide range of personal expenses through your business, allowing you to **reduce your taxable income** and keep more of what you earn.
 
@@ -194,7 +286,11 @@ One of the smartest financial moves you can make is to create a **personal compa
 Setting up a personal company gives you the **power** to reduce expenses, control income, and plan for the future in a **strategic** and **tax-efficient** way. It’s a powerful financial tool that anyone serious about building wealth should consider.
 
 
+[%breakable]
 == Don't let your opportunities become your disadvantages
+
+image::illustrations/money/money-opportunities-and-effort.jpg["A gardener uses a trowel rather than having a small robot plant a seedling.", width=560, align=center]
+
 In the world of wealth, every chance you get can either help you grow or set you back. This advice given to Jared Kushner by his father serves as a reminder that just because you have many chances to get ahead, it doesn't mean you should get too comfortable or misuse them.
 
 Wealth can make life easier, but without the right mindset, it can also make you lose your drive and stop you from coming up with new ideas.
@@ -205,7 +301,11 @@ Use your opportunities to get better, not as an excuse to stop trying hard.
 
 Every opportunity is a test to do better and a lesson if you're not careful.
 
+[%breakable]
 == Decide what you will not do for revenue
+
+image::illustrations/money/money-revenue-boundaries.jpg["A shopkeeper raises a hand to decline a stack of money offered over the workbench.", width=560, align=center]
+
 Before looking for more ways to make money from a product, decide which ways you are unwilling to use. A revenue idea that violates the product's purpose is not automatically a good opportunity.
 
 For me, that can mean looking for better donation experiences instead of adding advertising or bundling unwanted software. The constraint makes the problem harder, but it also makes the kind of business I want to build clearer.
