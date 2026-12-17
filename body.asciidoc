@@ -4,84 +4,152 @@ xref:time.asciidoc[⌛ TIME] xref:mind.asciidoc[🧠 MIND] xref:money.asciidoc[�
 
 '''
 
+[%breakable]
 == Health is the ultimate wealth
+
+image::illustrations/body/body-health-is-wealth.jpg["A gardener tends a tomato plant near a little piggy bank on the balcony.", width=560, align=center]
+
 If you are healthy of mind and body you can always do something to make your life better.
 
 Without your health you have nothing, make it a top priority in life.
 
 Taking care of your body and mind daily is not a waste of time.
 
+[%breakable]
 == Exercise your body daily
+
+image::illustrations/body/body-exercise-daily.jpg["A runner opens the door at dawn to a dog already holding the leash.", width=560, align=center]
+
 Make sure you move your body on a daily basis. Morning exercise will make you feel better about the rest of the day, it will give you momentum to achieve more. For instance, just running can also be a great way to process what's happening in your life and to get creative towards your immediate or long term goals.
 
 Daily exercise can be part of a ritual for high productivity. Whenever I don't exercise I'm usually less productive.
 
+[%breakable]
 == Clean between your teeth, gently
+
+image::illustrations/body/body-clean-between-teeth.jpg["A woman looks in the bathroom mirror while holding a strand of floss.", width=560, align=center]
+
 My routine of a toothpick, dental floss, a water flosser and brushing seems to leave me with less plaque buildup and better oral health. That is what I have noticed, not proof that everyone needs all four tools or that a particular sequence is best.
 
 The goal is cleaning, not scrubbing harder to get a polished feeling. Brush gently with a soft-bristled brush and fluoride toothpaste, and clean between your teeth daily. Ask your dentist which tools and technique suit your teeth and gums. Home care does not replace dental checkups or professional removal of hardened tartar.
 
 https://www.mouthhealthy.org/all-topics-a-z/flossing[ADA: Flossing] / https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth[ADA: Brushing your teeth]
 
+[%breakable]
 == Wash your hands with soap
+
+image::illustrations/body/body-wash-with-soap.jpg["Two children watch a cloud of soap bubbles rise from their hands at the sink.", width=560, align=center]
+
 This basic and obvious advice is actually not followed by lots of people, you can see it in public restrooms when people don't do it, and you can see it in friends that constantly get sick and have a bunch of unintended consequences to deal with because of not having this simple habit. Unwashed hands inevitably bring illness, downtime in your productivity, and unexpected costs.
 
+[%breakable]
 == Do not eat more than you need
+
+image::illustrations/body/body-eat-what-you-need.jpg["Two adults share a meal and pack leftovers while a hopeful cat watches.", width=560, align=center]
+
 Meal count is not a magic number. One or two meals a day has worked for me when I keep portions reduced and prioritize protein. That is my experience, not a rule that everyone should eat once a day.
 
 I reached my ideal weight while combining this routine with running, walking, climbing and lifting. I was also using retatrutide during this period, so I cannot honestly separate the effect of the drug from the effect of my habits or claim that fasting alone did it.
 
 Choose a routine that meets your nutritional needs and that you can keep doing. Eating fewer times does not mean eating less than your body needs.
 
+[%breakable]
 == Do not eat processed foods
+
+image::illustrations/body/body-unprocessed-food.jpg["A cook prepares fresh ingredients at a sunny kitchen counter.", width=560, align=center]
+
 Eat foods as close to their natural state as possible. Meats, vegetables and some grains.
 
+[%breakable]
 == Avoid soft drinks and juices, don't drink your calories
+
+image::illustrations/body/body-choose-your-drink.jpg["A diner reaches for lemon water past tall glasses with elaborate curling straws.", width=560, align=center]
+
 Stick to water, lemon juice water (no sugar), tea and coffee.
 
 
+[%breakable]
 == Avoid milk, soy milk
+
+image::illustrations/body/body-choosing-black-coffee.jpg["A coffee drinker considers a cup surrounded by small cream pitchers.", width=560, align=center]
+
 Milk is essentially liquid sugar and cow hormones you don't need. Lactose = sugar from milk. No benefits.
 
 Soy milk has some natural ingredients that slow the digestion of protein and carbs and can decrease the body's ability to absorb other necessary nutrients. There's also controversy in the amount of estrogens soy milk carries, just avoid it. Less is more.
 
 If you must, stick to "Oat milk" however know that even the best looking commercial Oat milk is full of additives, you're better off making your own "Oat milk" with Oats, Water and a touch of a low glycemic sweetner like agave.
 
+[%breakable]
 == Reduce or eliminate fruit intake
+
+image::illustrations/body/body-fruit-intake.jpg["A cook sets out a small bowl of fruit alongside other breakfast foods.", width=560, align=center]
+
 Fructose can only be metabolized by your liver whereas other sugars like glucose can be used as energy by every other cell in the body. Too many fruits can saturate your liver, thus increasing the chance of having high cholesterol or some other conditions like diabetes.
 
+[%breakable]
 == Drink a lot of water
+
+image::illustrations/body/body-drink-water.jpg["A person fills a reusable bottle while a dog carries a bowl toward the door.", width=560, align=center]
+
 Have with you a 1 or 2 liter water container all day. To make it easier I add lemon juice and ice, sometimes I add a few tea bags of different flavors and let it cold brew in the container with the lemon juice and water. Drinking water makes intermittent fasting much easier. You know you're doing it right if your urine is clear.
 
+[%breakable]
 == Count the walking around your workout
+
+image::illustrations/body/body-count-the-walking.jpg["A person walks past a bus stop with a trail of footprints linking the park and gym.", width=560, align=center]
+
 A workout is only part of how much I move in a day. My recent routine has included running a 5K and walking enough to reach 15,000 to over 20,000 total daily steps, alongside climbing and lifting.
 
 Those are my numbers, not an entry requirement for being healthy. Find a volume you can recover from and build up to it. Do not dismiss walking because it does not look like a hard workout.
 
+[%breakable]
 == Cardio in the mornings, weights/strength/technical training in the evenings
+
+image::illustrations/body/body-morning-and-evening-exercise.jpg["The same person jogs in the morning and lifts a dumbbell later that day.", width=560, align=center]
+
 Morning is an awesome time to get cardio in, especially cardio on an empty stomach. By doing some low moderate intensity cardio on an empty stomach, you are burning primarily fat. Cardio helps keep your metabolism in check, gives you a stronger heart (of course) and better breathing and endurance for whatever other physical activities.
 
 Then for your second workout session of the day, you no longer need to worry about time or energy spent on cardio. After a judicious warm up to avoid injuries you will be solely focused on what you're about to train, in my case it's climbing, and then if I have time left I will do weights.
 
+[%breakable]
 == Do strength training at least 4x/week
+
+image::illustrations/body/body-strength-training.jpg["A person works with dumbbells in a gym beside another person exercising.", width=560, align=center]
+
 Lifting, Climbing, Martial Arts, Calisthenics
 
+[%breakable]
 == Give sleep a bedtime, not just an intention
+
+image::illustrations/body/body-give-sleep-a-bedtime.jpg["A reader turns off a bedside lamp while a cat sprawls across the pillow.", width=560, align=center]
+
 I sleep better and get the hours I need when I go to bed between 9 and 10 pm. Knowing that window is more useful than vaguely telling myself to sleep more.
 
 Find the bedtime that works for you and make room for it in your evening. Mine is not a universal prescription. It is a practical boundary I can actually follow.
 
+[%breakable]
 == Resting is training
+
+image::illustrations/body/body-resting-is-training.jpg["A runner rests with feet up and running shoes parked by the door.", width=560, align=center]
+
 If you're going hard, leave a day or two of training, recovery is key to getting stronger. Listen to your body.
 
 Sometimes it's also necessary to work out moderately and not "kill" yourself on every session so that you can train more regularly. This will depend on the phase of your training cycle.
 
+[%breakable]
 == Be in nature as much as possible
+
+image::illustrations/body/body-be-in-nature.jpg["A person follows a little bird into a patch of trees near the city.", width=560, align=center]
+
 Be around nature or at least outdoors exposed to the sun at least one hour a day. If the weather does not allow for this, consider moving to another city.
 
 We are humans and there are multiple emotional, cognitive (focus, awareness) and health benefits to being outdoor and in nature.
 
+[%breakable]
 == Stay away from Alcohol, Meth, Opiates, Cocaine, Heroin and Nicotine
+
+image::illustrations/body/body-personal-choices-at-a-party.jpg["A person holds a glass of sparkling water as they step away from a party drinks table.", width=560, align=center]
+
 Alcohol which is a widely accepted and encouraged drug by friends is very destructive and it has also very bad effects when it comes to ageing. It's total crap, stay away from it. If you must drink, do so very moderately, do not make it a habit.
 
 Beer? no more than two. Wine? no more than two glasses. Whiskey or stronger spirits, add ice and sip it very slowly. Getting wasted is stupid, you're literally poisoning your body and all the bad reactions like puking, headaches are your body trying to rid of the alcohol.
@@ -90,7 +158,11 @@ I have lost multiple loved ones to alcohol alone.
 
 The other drugs mentioned are self destructive and highly addictive, do not even try, you will regret them.
 
+[%breakable]
 == NMN, NAD+, Resveratrol
+
+image::illustrations/body/body-nmn-nad-resveratrol.jpg["A reader looks at an anatomy book and notes with abstract cell shapes.", width=560, align=center]
+
 
 NMN stands for nicotinamide mononucleotide, a molecule naturally occurring in all life forms. At the molecular level, it is a ribo-nucleotide, which is a basic structural unit of the nucleic acid RNA.
 
@@ -117,7 +189,11 @@ Resveratrol could be found in many foods, such as grapes, red wine, peanuts, and
 NMN and Resveratrol often come together in supplements I consume daily (1 gram daily)
 
 
+[%breakable]
 == Whey Protein and Glutathione
+
+image::illustrations/body/body-whey-and-glutathione.jpg["A reader examines a plain jar beside a notebook and two other jars.", width=560, align=center]
+
 
 Whey is a protein complex derived from milk with a diverse range of health benefits. It is a rich source of the essential amino acids in higher concentrations compared with vegetable sources such as soy.
 
@@ -127,7 +203,11 @@ Whey protein is rich in the sulfur-containing amino acids, which enhance the bod
 
 Glutathione is arguably the most important water-soluble antioxidant found in the body, participating in crucial detoxification reactions in the liver. Glutathione is known to be essential to immunity, body antioxidative capacity, and general well-being, and decreased levels of glutathione are associated with a long list of ailments such as neurodegenerative disease, cirrhosis, and the aging process itself.
 
+[%breakable]
 == Creatine
+
+image::illustrations/body/body-creatine.jpg["A person pauses beside a closed tub and notebook while packing a gym bag.", width=560, align=center]
+
 
 Creatine supplementation works by increasing intramuscular and intracerebral stores of creatine and phosphocreatine, which helps prevent ATP depletion, stimulate protein synthesis, and reduce protein breakdown. The way I see it, it helps you recycle ATP (your cell's energy currency) which helps you train longer and harder.
 
@@ -145,7 +225,11 @@ Creatine is a naturally occurring compound found in muscle cells, and it's well 
 
 **How to Use Creatine**: It's generally recommended to take 3-5 grams of creatine daily, preferably with a carbohydrate source to improve absorption. For best results, pair it with your workouts, but also keep up your hydration. Drinking plenty of water ensures proper utilization of creatine and helps prevent cramping during intense exercise.
 
+[%breakable]
 == Glutamine
+
+image::illustrations/body/body-glutamine.jpg["A library reader studies a book next to a small skeleton model.", width=560, align=center]
+
 
 Glutamine is required for countless functions in the human body, including maintaining muscle tissue and supporting immune system function.
 
@@ -163,12 +247,20 @@ Intense exercise is known to reduce glutamine stores, making less glutamine avai
 
 I always take Glutamine after my intense workouts.
 
+[%breakable]
 == Glucosamine and Chondroitin
+
+image::illustrations/body/body-glucosamine-and-chondroitin.jpg["A person looks at a small teaching model of a knee joint.", width=560, align=center]
+
 Glucosamine and chondroitin are two naturally occurring compounds within your cartilage. One of many important purposes of cartilage is to protect and cushion the ends of your bones.
 
 In my experience (not sure if it's placebo), pain in my wrists, elbows and knees after I turned 30 from extended workouts has gone away after taking 2 pills for a few days in a row. Many experts still do not agree on its effectiveness, so just give them a skeptical try and see if they help you.
 
+[%breakable]
 == Collagen: Building Blocks for Your Skin, Joints, and Muscles
+
+image::illustrations/body/body-collagen.jpg["A craftsperson studies a grid of woven strands and a draped piece of cloth.", width=560, align=center]
+
 
 Collagen is the most abundant protein in the human body and plays a vital role in maintaining the **integrity of your skin, joints, and muscles**. As we age, collagen production naturally declines, leading to **wrinkles**, **joint pain**, and **loss of muscle mass**. However, supplementing with collagen can help slow this process and provide several key benefits:
 
@@ -183,11 +275,19 @@ Collagen is the most abundant protein in the human body and plays a vital role i
 Collagen is more than just a beauty supplement—it's a powerful protein that supports your overall **joint**, **muscle**, and **skin health**, keeping you feeling and looking great as you age.
 
 
+[%breakable]
 == Moisturize your skin after showers/baths
+
+image::illustrations/body/body-moisturize-after-bathing.jpg["A person in a robe applies moisturizer to the back of a hand beside a fogged mirror.", width=560, align=center]
+
 
 Your skin is your largest and most visible organ, take care of it after you shower or take a bath, specially if you live in a dry climate. It will remain healthy, shiny and young looking for longer. This I learned from my grandma Ata who had such beautiful skin and looked youthful for very long.
 
+[%breakable]
 == Sauna: Sweat for Longevity and Recovery
+
+image::illustrations/body/body-sauna.jpg["A person sits calmly on a wooden sauna bench wrapped in a towel.", width=560, align=center]
+
 
 The use of a sauna offers numerous health benefits that extend beyond simple relaxation. Regular sauna sessions can positively impact your **cardiovascular health**, **recovery**, and **overall longevity**.
 
@@ -205,7 +305,11 @@ The use of a sauna offers numerous health benefits that extend beyond simple rel
 
 Using a sauna regularly can improve **recovery**, **heart health**, and even contribute to **longevity**, making it a powerful addition to your daily routine for both body and mind.
 
+[%breakable]
 == Ghrelin and Leptin: Mastering Hunger and Fullness
+
+image::illustrations/body/body-hunger-and-fullness.jpg["A diner pauses with a fork above a plate as two little flags pull against each other.", width=560, align=center]
+
 
 Two key hormones regulate your feelings of **hunger** and **fullness**: **ghrelin** and **leptin**. Understanding and managing these hormones can help you maintain a healthy body weight and avoid overeating.
 
