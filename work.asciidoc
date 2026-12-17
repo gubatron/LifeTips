@@ -1,4 +1,8 @@
 = 💼 WORK/LEADERSHIP/ENTREPRENEURSHIP
+:tip-image-attrs: width=480, align=center
+ifdef::backend-pdf[]
+:tip-image-attrs: width=240, float=right
+endif::[]
 
 xref:time.asciidoc[⌛ TIME] - xref:body.asciidoc[💪 BODY] - xref:mind.asciidoc[🧠 MIND] - xref:money.asciidoc[💰 MONEY] - xref:people.asciidoc[🤝 PEOPLE]
 
@@ -9,7 +13,7 @@ Leadership is about people, make sure to learn all the tips in the xref:people.a
 [%breakable]
 == Ask questions instead of giving direct orders, Best Ideas > Consensus
 
-image::illustrations/work/work-ask-questions.jpg["A foreperson listens while two coworkers show a comparison of two model shelves.", width=480, align=center]
+image::illustrations/work/work-ask-questions.jpg["A foreperson listens while two coworkers show a comparison of two model shelves.", {tip-image-attrs}]
 
 Asking questions is a good way of making them think it was their idea, also, it's a great way to understand why they might be doing things in a way that seems wrong to you. Dale Carnegie's lesson on leadership.
 
@@ -20,28 +24,28 @@ It's better to create the opportunity to ask questions in order to have all the 
 [%breakable]
 == Praise in public, correct in private
 
-image::illustrations/work/work-praise-in-public.jpg["Two colleagues applaud a coworker by a table, near a separate room with two chairs.", width=480, align=center]
+image::illustrations/work/work-praise-in-public.jpg["Two colleagues applaud a coworker by a table, near a separate room with two chairs.", {tip-image-attrs}]
 
 Heard this one from Pablo Escobar. Great tip for leadership.
 
 [%breakable]
 == Don't have mediocre people in your team
 
-image::illustrations/work/work-build-a-strong-team.jpg["Three mechanics compare a square wheel and a round wheel for a workshop cart.", width=480, align=center]
+image::illustrations/work/work-build-a-strong-team.jpg["Three mechanics compare a square wheel and a round wheel for a workshop cart.", {tip-image-attrs}]
 
 Look for smart, perfectionists, overachievers, people that will tell you what to do to make the company/product/services better. People who were great academically tend to have these qualities in my experience. This doesn't mean people with formal education can't be this way, but outstanding academic performance is a good way to spot them.
 
 [%breakable]
 == Lead by example
 
-image::illustrations/work/work-lead-by-example.jpg["A crew lead clears a rainy street drain while teammates work behind him.", width=480, align=center]
+image::illustrations/work/work-lead-by-example.jpg["A crew lead clears a rainy street drain while teammates work behind him.", {tip-image-attrs}]
 
 Works better than telling people what to do or even giving advice. People will end up doing the things that are good for them when they are inspired or when they finally figure things out. Actions speak louder than words. Be an inspiration.
 
 [%breakable]
 == Delegate the outcome and define when you are needed
 
-image::illustrations/work/work-delegate-the-outcome.jpg["Two craftspeople hand off a model bridge and point to a bell for help.", width=480, align=center]
+image::illustrations/work/work-delegate-the-outcome.jpg["Two craftspeople hand off a model bridge and point to a bell for help.", {tip-image-attrs}]
 
 Delegation is more useful when there is a clear person responsible for carrying the work forward. Say what they own, which decisions they can make and when they should bring a problem back to you.
 
@@ -50,21 +54,21 @@ Ask for progress at useful intervals, not permission requests for every small st
 [%breakable]
 == Listen to your team
 
-image::illustrations/work/work-listen-to-your-team.jpg["A team leans in as a colleague holds up a small cardboard prototype.", width=480, align=center]
+image::illustrations/work/work-listen-to-your-team.jpg["A team leans in as a colleague holds up a small cardboard prototype.", {tip-image-attrs}]
 
 If you have surrounded yourself with a great team that is.
 
 [%breakable]
 == Listen to your users/customers
 
-image::illustrations/work/work-listen-to-customers.jpg["A customer demonstrates an awkward teapot handle while the potter takes notes.", width=480, align=center]
+image::illustrations/work/work-listen-to-customers.jpg["A customer demonstrates an awkward teapot handle while the potter takes notes.", {tip-image-attrs}]
 
 They're an endless source of inspiration. Listen hard and use negative feedback as a challenge.
 
 [%breakable]
 == Reuse the lesson without mixing the businesses
 
-image::illustrations/work/work-reuse-the-lesson.jpg["One mechanic holds up a sketch for a mechanic working on the other side of a divider.", width=480, align=center]
+image::illustrations/work/work-reuse-the-lesson.jpg["One mechanic holds up a sketch for a mechanic working on the other side of a divider.", {tip-image-attrs}]
 
 A working solution in one project can teach you how to solve a similar problem in another. It does not mean the two projects should share accounts, billing, data or responsibilities.
 
@@ -73,42 +77,42 @@ Borrow the idea deliberately. Keep each business's boundaries clear. A useful ex
 [%breakable]
 == Only make changes if they make things better
 
-image::illustrations/work/work-make-useful-changes.jpg["A maker holds ornate replacement handles while a child reaches for the simple kettle.", width=480, align=center]
+image::illustrations/work/work-make-useful-changes.jpg["A maker holds ornate replacement handles while a child reaches for the simple kettle.", {tip-image-attrs}]
 
 Remember what your core mission and values are, don't follow trends if they don't align, it's more to maintain and it can ruin your product.
 
 [%breakable]
 == Release early, release often
 
-image::illustrations/work/work-release-early.jpg["A bicycle maker listens as a person points to a detail on a prototype.", width=480, align=center]
+image::illustrations/work/work-release-early.jpg["A bicycle maker listens as a person points to a detail on a prototype.", {tip-image-attrs}]
 
 Get feedback from your customers as soon as possible
 
 [%breakable]
 == Learn to prioritize
 
-image::illustrations/work/work-learn-to-prioritize.jpg["An office worker holds a bucket under a ceiling leak while the paperwork waits.", width=480, align=center]
+image::illustrations/work/work-learn-to-prioritize.jpg["An office worker holds a bucket under a ceiling leak while the paperwork waits.", {tip-image-attrs}]
 
 If there's a wound, first stop the bleeding, then you will be able to think more clearly in times of crisis.
 
 [%breakable]
 == Do not overplan
 
-image::illustrations/work/work-do-not-overplan.jpg["A hiker with an unfurled map points to a path a park worker has opened.", width=480, align=center]
+image::illustrations/work/work-do-not-overplan.jpg["A hiker with an unfurled map points to a path a park worker has opened.", {tip-image-attrs}]
 
 Planning is guessing, be ready to adapt and pivot completely if necessary.
 
 [%breakable]
 == Less is more
 
-image::illustrations/work/work-less-is-more.jpg["A cook serves a simple bowl of soup while a tray of garnishes goes unused.", width=480, align=center]
+image::illustrations/work/work-less-is-more.jpg["A cook serves a simple bowl of soup while a tray of garnishes goes unused.", {tip-image-attrs}]
 
 Focus only on what's more important and try to deliver the best of it possible as this is usually what your users/customers truly care about.
 
 [%breakable]
 == Make sure to establish "line of sight" before you begin
 
-image::illustrations/work/work-line-of-sight.jpg["Two people line up holes in cardboard panels to see a target through them.", width=480, align=center]
+image::illustrations/work/work-line-of-sight.jpg["Two people line up holes in cardboard panels to see a target through them.", {tip-image-attrs}]
 
 Before embarking on any new project, make sure to think through of all the obstacles and aim to solve the hardest ones first if it's not possible to establish line of sight first but it might be worth giving it a try. Fail fast.
 
@@ -119,34 +123,34 @@ Some innovative companies have gone ahead and done it anyway and when they succe
 [%breakable]
 == Do the hardest thing first, fail fast
 
-image::illustrations/work/work-test-the-hardest-thing-first.jpg["A designer presses on a model bridge while smaller pieces wait on the workbench.", width=480, align=center]
+image::illustrations/work/work-test-the-hardest-thing-first.jpg["A designer presses on a model bridge while smaller pieces wait on the workbench.", {tip-image-attrs}]
 
 
 [%breakable]
 == Inconvenience is opportunity
 
-image::illustrations/work/work-inconvenience-is-opportunity.jpg["A person rolls a small footbridge over a puddle for two pedestrians.", width=480, align=center]
+image::illustrations/work/work-inconvenience-is-opportunity.jpg["A person rolls a small footbridge over a puddle for two pedestrians.", {tip-image-attrs}]
 
 Where others see problems you can find business models by providing solutions.
 
 [%breakable]
 == If you don't like something try to change it
 
-image::illustrations/work/work-try-to-change-it.jpg["Two people prepare to move a bench that other pedestrians struggle to walk past.", width=480, align=center]
+image::illustrations/work/work-try-to-change-it.jpg["Two people prepare to move a bench that other pedestrians struggle to walk past.", {tip-image-attrs}]
 
 Don't be a complainer, seize the opportunity. Be proactive.
 
 [%breakable]
 == Always do your best
 
-image::illustrations/work/work-do-your-best.jpg["A woodworker smooths an edge of a birdhouse while a bird waits on the bench.", width=480, align=center]
+image::illustrations/work/work-do-your-best.jpg["A woodworker smooths an edge of a birdhouse while a bird waits on the bench.", {tip-image-attrs}]
 
 Always try harder.
 
 [%breakable]
 == Optionality: Keeping Your Options Open in Decision-Making
 
-image::illustrations/work/work-keep-options-open.jpg["A woman waits at a railway switch with tracks branching on both sides.", width=480, align=center]
+image::illustrations/work/work-keep-options-open.jpg["A woman waits at a railway switch with tracks branching on both sides.", {tip-image-attrs}]
 
 
 https://x.com/chamath:[Chamath Palihapitiya], a successful entrepreneur and investor, emphasizes the importance of maintaining **"Optionality"** in decision-making. Optionality refers to the ability to **keep your future choices open**, rather than locking yourself into a single, final outcome. Understanding whether your decisions are **final** or **reversible** is key to making wise choices in both business and life.

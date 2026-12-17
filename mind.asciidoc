@@ -1,4 +1,8 @@
 = 🧠 MIND
+:tip-image-attrs: width=480, align=center
+ifdef::backend-pdf[]
+:tip-image-attrs: width=240, float=right
+endif::[]
 
 xref:time.asciidoc[⌛ TIME] - xref:body.asciidoc[💪 BODY] - xref:money.asciidoc[💰 MONEY] - xref:work.asciidoc[💼 WORK/LEADERSHIP] - xref:people.asciidoc[🤝 PEOPLE]
 
@@ -7,7 +11,7 @@ xref:time.asciidoc[⌛ TIME] - xref:body.asciidoc[💪 BODY] - xref:money.asciid
 [%breakable]
 == Do what you love and do it a lot
 
-image::illustrations/mind/mind-do-what-you-love.jpg["A woman holds up a crooked pot while her friend grins at her latest creation.", width=480, align=center]
+image::illustrations/mind/mind-do-what-you-love.jpg["A woman holds up a crooked pot while her friend grins at her latest creation.", {tip-image-attrs}]
 
 However, make sure that what you love doing doesn't harm others. Differentiate what you love doing from unhealthy addictions.
 
@@ -16,7 +20,7 @@ We are what we do and doing what we love makes us happy.
 [%breakable]
 == Always be learning
 
-image::illustrations/mind/mind-always-be-learning.jpg["A woman waters a little plant growing out of a stack of books.", width=480, align=center]
+image::illustrations/mind/mind-always-be-learning.jpg["A woman waters a little plant growing out of a stack of books.", {tip-image-attrs}]
 
 If possible try learning something new everyday. The yearly compound growth of this habit will make you a far better person every year.
 
@@ -25,14 +29,14 @@ Books, audiobooks, podcasts, projects and listening to smart people.
 [%breakable]
 == Get out of your comfort zone
 
-image::illustrations/mind/mind-get-out-of-your-comfort-zone.jpg["A hesitant dancer takes a step off a small rug toward an encouraging teacher.", width=480, align=center]
+image::illustrations/mind/mind-get-out-of-your-comfort-zone.jpg["A hesitant dancer takes a step off a small rug toward an encouraging teacher.", {tip-image-attrs}]
 
 This is how we truly grow, making that uncomfortable feeling going away because that which was hard is now easier.
 
 [%breakable]
 == Keep your house in order
 
-image::illustrations/mind/mind-keep-your-house-in-order.jpg["A woman works at a tidy table while her cat inspects an empty laundry basket.", width=480, align=center]
+image::illustrations/mind/mind-keep-your-house-in-order.jpg["A woman works at a tidy table while her cat inspects an empty laundry basket.", {tip-image-attrs}]
 
 Always keep your room, dwelling, house, office, car, workplace clean and ordered.
 
@@ -45,7 +49,7 @@ An orderly life means more xref:time.asciidoc#keep-your-things-in-order-%EF%B8%8
 [%breakable]
 == Travel ✈️
 
-image::illustrations/mind/mind-travel.jpg["A traveler shares a snack with a market vendor while holding a folded map.", width=480, align=center]
+image::illustrations/mind/mind-travel.jpg["A traveler shares a snack with a market vendor while holding a folded map.", {tip-image-attrs}]
 
 When you do, explore the geography, learn the history, the culture, the language, the food, get out of your comfort zone.
 
@@ -56,7 +60,7 @@ When you come back home you will be more aware of that which you have just exper
 [%breakable]
 == Not everybody is like you
 
-image::illustrations/mind/mind-not-everybody-is-like-you.jpg["Two people with different trails of footprints pause to let each other pass a puddle.", width=480, align=center]
+image::illustrations/mind/mind-not-everybody-is-like-you.jpg["Two people with different trails of footprints pause to let each other pass a puddle.", {tip-image-attrs}]
 
 When someone acts in a very different way, perhaps even stupid or irrational, be empathetic and try to think what their journey has been or if they have mental health issues causing such behaviours.
 
@@ -71,7 +75,7 @@ This also applies to intellectual quotients, what may seem obvious to you might 
 [%breakable]
 == Study History, Sociology, Psychology, Logic, Politics
 
-image::illustrations/mind/mind-study-how-people-think.jpg["Two readers look at the same chess pawn through magnifying glasses and see different pieces.", width=480, align=center]
+image::illustrations/mind/mind-study-how-people-think.jpg["Two readers look at the same chess pawn through magnifying glasses and see different pieces.", {tip-image-attrs}]
 
 
 Make sure you have read Harari, Kahneman, The Skeptic's Guide to the Universe. Try to understand as much as you can how individuals and large groups of people think and have reacted in the past.
@@ -81,7 +85,7 @@ Learn about the history of the world, europe and its wars, capitalism, socialism
 [%breakable]
 == Dealing with loss
 
-image::illustrations/mind/mind-dealing-with-loss.jpg["A woman holds a mug by the window beside an empty chair with a familiar cardigan.", width=480, align=center]
+image::illustrations/mind/mind-dealing-with-loss.jpg["A woman holds a mug by the window beside an empty chair with a familiar cardigan.", {tip-image-attrs}]
 
 Losing a loved one is distinct from other adversities you may encounter in life. Most people have a variety of coping mechanisms to handle setbacks, but when someone passes away, there's nothing you can do to bring them back.
 
@@ -98,7 +102,7 @@ In my experience, grief doesn't fully fade but can become akin to an old injury.
 [%breakable]
 == Don’t Let Your Opportunities Become Your Disadvantages
 
-image::illustrations/mind/mind-opportunities-and-disadvantages.jpg["A woman takes the stairs past an elevator that contains a comfortable armchair.", width=480, align=center]
+image::illustrations/mind/mind-opportunities-and-disadvantages.jpg["A woman takes the stairs past an elevator that contains a comfortable armchair.", {tip-image-attrs}]
 
 
 Opportunities are a double-edged sword. While having access to more resources and advantages can be a great gift, it can also lead to **complacency** and a lack of **grit**. My kids are lucky enough to have everything I didn’t growing up. However, having it all can sometimes take away the drive and hunger to **strive**, to **overcome**.
