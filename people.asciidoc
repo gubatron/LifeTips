@@ -5,18 +5,34 @@ xref:time.asciidoc[⌛ TIME] - xref:body.asciidoc[💪 BODY] - xref:mind.asciido
 '''
 
 
+[%breakable]
 == Don't talk shit behind anybody's back
+
+image::illustrations/people/people-speak-directly.jpg["A man pulls up an empty chair while his companion leans in to whisper at a café table.", width=560, align=center]
+
 If you care about them, it's better that you find the way to say things to their face, but try to understand first why they are acting out in a way in which you don't agree.
 Lesson from my mother.
 
+[%breakable]
 == Celebrate other people's victories as your own
+
+image::illustrations/people/people-celebrate-victories.jpg["A runner raises a trophy as a friend cheers with flowers at the finish line.", width=560, align=center]
+
 Nothing good comes from envy, envy is pathetic. In the end the ego is an illusion, we are all made of the same atoms and energy and we will all die. Stay away from envious people as they never want anything good for you.
 
+[%breakable]
 == Be loyal and be there for your friends
+
+image::illustrations/people/people-show-up-for-friends.jpg["Two friends carry a moving box in the rain under one tiny umbrella.", width=560, align=center]
+
 The best friends are ALWAYS there when you need them and they will never betray you. Be that kind of person for your friends and family.
 Lesson from Alden Torres.
 
+[%breakable]
 == Treat everyone you meet with respect and dignity
+
+image::illustrations/people/people-treat-others-with-respect.jpg["A street sweeper and a suited pedestrian bow to each other as they hold open a gate.", width=560, align=center]
+
 
 Respect: a feeling of deep admiration for someone or something elicited by their abilities, qualities, or achievements.
 
@@ -26,89 +42,173 @@ Treat everyone with the utmost respect and dignity, even in failure.
 
 Bill Campbell's lesson.
 
+[%breakable]
 == Be generous
+
+image::illustrations/people/people-be-generous.jpg["A baker and a neighbor divide an oversized round loaf as a bird watches through the window.", width=560, align=center]
+
 Share and be generous of your time and resources with friends and family.
 Lesson from my best friends.
 
+[%breakable]
 == Always be yourself, have your own personality
+
+image::illustrations/people/people-be-yourself.jpg["A person carries a patchwork umbrella among a row of plain dark umbrellas.", width=560, align=center]
+
 Think for yourself, act for yourself, don't do something you believe isn't right just because others are doing it.
 Lesson from my mother.
 
+[%breakable]
 == Don’t criticize, condemn or complain
+
+image::illustrations/people/people-look-for-the-good.jpg["Two neighbors notice a new flower in their crooked planter.", width=560, align=center]
+
 This one is really hard for someone like me, as I care a lot about truth and I will say things to people's faces. Try to always find a common ground, or something that you genuinely like about the other person to soften them before you try to make any critic. People's egos are fragile, but they're also easily fed.
 [quote]
 Criticism is futile because it puts a person on the defensive and usually makes him strive to justify himself. Criticism is dangerous, because it wounds a person’s precious pride, hurts his sense of importance, and arouses resentment. …. Any fool can criticize, condemn and complain—and most fools do. But it takes character and self-control to be understanding and forgiving.
 
 Dale Carnegie's lesson.
 
+[%breakable]
 == Give honest and sincere appreciation
+
+image::illustrations/people/people-give-sincere-appreciation.jpg["A customer points out the painted bird on a bowl as the potter holds it up.", width=560, align=center]
+
 People can easily smell when you are faking compliments, if you see something you like on the person, praise them generously about it and ask them about it if you have any curiosity. This will feed their ego, and you will be surprised as to what can happen after such praises, specially when you're dealing with somebody giving you some sort of service, in most cases you can get away with more than you thought you'd get.
 Dale Carnegie's lesson.
 
+[%breakable]
 == Smile
+
+image::illustrations/people/people-smile.jpg["A bus driver and two passengers exchange smiles by the open door.", width=560, align=center]
+
 Smiles are contagious.
 Dale Carnegie's lesson.
 
+[%breakable]
 == Be courteous
+
+image::illustrations/people/people-be-courteous.jpg["A man holds the elevator door for an older woman carrying a tote bag.", width=560, align=center]
+
 Always say "Please" and "Thank you" when you need something from others. Hold doors for strangers, let other people exit elevators before you, give others your seat in public transport.
 
+[%breakable]
 == Try to remember people's names
+
+image::illustrations/people/people-remember-names.jpg["A barista and a familiar customer wave to each other across the counter.", width=560, align=center]
+
 Their names are the foundation of their egos. If you remember someone's names after days, weeks or months, next time you see them you'll blow them away, and they'll feel more important as they have a place in your mind.
 
+[%breakable]
 == If you're wrong, admit it quickly
+
+image::illustrations/people/people-admit-mistakes.jpg["A man with a spirit level raises his palm while his companion holds up their crooked picture.", width=560, align=center]
+
 Being able to admit you're wrong and changing course is a sign of intelligence. Do not become a prisoner of dogmas nor your ego, this makes you free to grow faster.
 Dale Carnegie's lesson.
 
+[%breakable]
 == Begin in a friendly way
+
+image::illustrations/people/people-start-friendly.jpg["Two gardeners chat across a fence beneath their enormous sunflowers.", width=560, align=center]
+
 Try to first find a common ground, tell them what they already agree on, get them to start saying yes.
 Dale Carnegie's lesson.
 
+[%breakable]
 == Talk about what they want/like
+
+image::illustrations/people/people-talk-about-their-interests.jpg["One person shows off a model sailboat while the other listens with their phone face down.", width=560, align=center]
+
 If you can figure out what is it that matters to others, talk about it, if you don't know anything about try to genuinely ask about it for your own curiosity, this can lead to them talking a lot while you just listen.
 
 This also applies to doing, me being a person who lacks empathy this is very hard, and I always end up having them do what I like to do, which makes it hard to make new friends, but in my case, I tend to prioritize my own time and growth more than the enjoyment of others, and I'm fine with that.
 
+[%breakable]
 == Surround yourself with positive and genuine people
+
+image::illustrations/people/people-find-positive-company.jpg["Three friends set out a picnic on a blanket beside a collapsed table as their dog looks on.", width=560, align=center]
+
 Stay away from negative people, they are usually those who always complain and don't ever suggest solutions nor take action.
 Stay away from people who talk behind other's backs, as they will inevitably envy and talk shit about you.
 Better to be alone than in bad company. Lesson from my mother.
 
+[%breakable]
 == Stay away from liars and thieves
+
+image::illustrations/people/people-choose-honest-company.jpg["Two card players gesture toward an empty chair as an extra card drops beside the third player.", width=560, align=center]
+
 If you catch someone lying or stealing you can't really ever trust them, push them or cut them away from your life as soon as possible.
 
+[%breakable]
 == Do not lie
 
+image::illustrations/people/people-tell-the-truth.jpg["A child holds up a ball to explain a broken flowerpot while a cat sits nearby.", width=560, align=center]
+
+
+[%breakable]
 == Do not steal
 
+image::illustrations/people/people-return-what-isnt-yours.jpg["A man holds out a coin purse to the woman returning for it at a park bench.", width=560, align=center]
+
+
+[%breakable]
 == Don't borrow things
+
+image::illustrations/people/people-return-borrowed-items.jpg["A man returns a watering can at a neighbor's door as it begins to rain.", width=560, align=center]
+
 And if you must borrow things, make sure to return them right away.
 
+[%breakable]
 == Don't lend things
+
+image::illustrations/people/people-set-lending-boundaries.jpg["Two gardeners talk over a fence, one holding a shovel and the other a bent rake.", width=560, align=center]
+
 Unless you're willing to lose them or to be nagging people to return them. Most people will borrow things and never return them.
 
 If someone comes asking for something you're not really needing or using anymore, just give it away, as they'll do you the favor to declutter your life.
 
+[%breakable]
 == Surround yourself with smarter people
+
+image::illustrations/people/people-learn-from-others.jpg["An apprentice watches a baker shape a loaf beside their own duck-shaped dough.", width=560, align=center]
+
 It's better to be with people you can learn from, also hardworking, sincere, loyal people.
 
+[%breakable]
 == Be humble
+
+image::illustrations/people/people-stay-humble.jpg["A chess player watches a child make a move while a trophy sits at the side of the board.", width=560, align=center]
+
 There is always someone better than you in whatever it is that you do. Be modest.
 
+[%breakable]
 == Expect to be judged by your appearance
+
+image::illustrations/people/people-first-impressions.jpg["A bird parades in extravagant feathers before a row of unimpressed sparrows.", width=560, align=center]
+
 It must be an evolutionary thing, but humans are influenced by plumage.
 
 Don't underestimate what a good appearance can do for you.
 
 Being healthy and fit is the ultimate way to be attractive, desirable, not invisible.
 
+[%breakable]
 == Don't judge people by their looks
+
+image::illustrations/people/people-look-past-appearances.jpg["A visitor holding a top hat looks on in surprise while a clockmaker repairs a complicated clock.", width=560, align=center]
+
 There are many truly smart and powerful people who are very humble and who hate the attention.
 
 Do not judge people by their appearance, clothes, race, if anything judge them by their actions.
 
 This also goes the other way around, other people use plumage to look more interesting, rich, smarter, do not be deceived, pay close attention to their actions.
 
+[%breakable]
 == Most people's IQ's are under 130 points
+
+image::illustrations/people/people-notice-different-strengths.jpg["People at a table mend a toy, fit puzzle pieces together, and sketch a route on a map.", width=560, align=center]
+
 Looking at the normal distribution of Intellectual Coefficients, it's clear that most people out in the world are borderline moronic.
 
 Most people are downright stupid and emotional. A lot of what seems simple and a no brainer to you is not so evident for them. Use this to your advantage.
@@ -121,21 +221,41 @@ This might be in big part due to biological factors and/or poor upbringing. Most
 
 At the same time, higher IQ individuals are more selective and more cautious when it comes to reproduction.
 
+[%breakable]
 == Embrace your differences, exploit them
+
+image::illustrations/people/people-embrace-differences.jpg["Three musicians play together at a fair with a homemade string instrument, a box drum, and an accordion.", width=560, align=center]
+
 Don't try to look like something you are not, instead embrace your differences, they are what makes you beautiful and attractive to others.
 
+[%breakable]
 == Don't let a friend or lover ever lay a hand on you
+
+image::illustrations/people/people-friends-and-safety.jpg["A person carrying an overnight bag is welcomed at a friend's open door.", width=560, align=center]
+
 If someone physicically tries or hurts you, get away from that person as soon as possible, they have bad issues they need to deal with and you should not be subject to them, it can damage your life in unnecessary ways.
 
+[%breakable]
 == Learn to Identify Toxic/Bad People and try to get them out of your life or to not be that close ==
+
+image::illustrations/people/people-step-away.jpg["A person leaves a tense conversation in the park and waves to someone on a bench.", width=560, align=center]
+
 They're never wrong, it's always somebody elses fault (never take accountability), they talk badly behind people's backs, they think they're better than others because they can get away with doing bad things, they're manipulative, narcissistic, envious. They treat you one way when in private and another in public. They treat servers, maids, garbage people, etc. like crap (superiority bs), they're racist, they only treat others when they need something (they're only friends when they need something from you), they put people down for fun, they treat animals badly, they show lack of compassion for others, they don't accept your boundaries, they insult you, they never apologize, all the bad things they do when called out are just "joking", they yell at you for crying (no compassion), they can't ever celebrate anybody else successes (envious), they feel pleasure when others are failing/hurting, they throw trash out of a car's window/litter, they steal you.
 
 Cut these douchebags from your life as soon as possible, don't take shit from assholes.
 
+[%breakable]
 == Keep your voice down ==
+
+image::illustrations/people/people-keep-your-voice-down.jpg["Two people lean in to talk softly while a cat sleeps undisturbed by the table.", width=560, align=center]
+
 Do not yell at anybody, don't let anybody yell at you.
 
+[%breakable]
 == Answer the strongest version of the argument
+
+image::illustrations/people/people-strengthen-the-argument.jpg["Two people at a library table study each other's model bridges and sketches.", width=560, align=center]
+
 When somebody wants to debate, first try to state the strongest fair version of their argument. If you cannot explain what they mean without making them sound stupid, you may not understand them yet.
 
 Then answer with facts and, when useful, sources and numbers. You do not have to agree to take their reasoning seriously. An insult or automated spam does not deserve the same attention as a person arguing in good faith.
