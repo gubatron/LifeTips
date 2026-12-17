@@ -32,7 +32,7 @@ This will help you understand the value of your money and time and it will help 
 [%breakable]
 == Save to cover your expenses in case of emergency, invest to grow your net worth
 
-image::illustrations/money/money-save-and-invest.jpg["An umbrella waits by the door while a person tends a seedling near a rainy window.", width=560, align=center]
+image::illustrations/money/money-save-and-invest.jpg["A person plants seeds in a pot by the rainy window, with an umbrella ready by the door.", width=560, align=center]
 
 Save so you can have your monthly costs covered for a year or even two (depending on your risk tolerance), any more money you make that you don't need should be allocated across your portfolio on different risk levels, more on this with the next tip.
 
@@ -106,7 +106,7 @@ Try to live debt free, you might sleep better at night.
 [%breakable]
 == Do not invest unless you're willing to lose 100% of that capital
 
-image::illustrations/money/money-know-what-you-can-lose.jpg["A person considers setting aside a small bag of coins while household necessities stay close by.", width=560, align=center]
+image::illustrations/money/money-know-what-you-can-lose.jpg["A person weighs what to do with a small bag of coins while groceries sit on the table.", width=560, align=center]
 
 
 Do not invest vital savings. Do not invest money you or your family will need.
