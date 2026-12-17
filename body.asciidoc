@@ -27,7 +27,7 @@ Daily exercise can be part of a ritual for high productivity. Whenever I don't e
 [%breakable]
 == Clean between your teeth, gently
 
-image::illustrations/body/body-clean-between-teeth.jpg["A woman looks in the bathroom mirror while holding a strand of floss.", width=480, align=center]
+image::illustrations/body/body-clean-between-teeth.jpg["A woman holds a floss pick by a bathroom sink.", width=480, align=center]
 
 My routine of a toothpick, dental floss, a water flosser and brushing seems to leave me with less plaque buildup and better oral health. That is what I have noticed, not proof that everyone needs all four tools or that a particular sequence is best.
 

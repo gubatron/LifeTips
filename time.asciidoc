@@ -40,7 +40,7 @@ If you have something more important to do than what they ask of you, say no. Yo
 [%breakable]
 == Wear a wristwatch ⌚
 
-image::illustrations/time/wear-a-wristwatch.jpg["One hiker checks a wristwatch while the other's enormous hat brim snags a backpack.", width=480, align=center]
+image::illustrations/time/wear-a-wristwatch.jpg["A hiker checks her wristwatch on a trail while another hiker walks ahead.", width=480, align=center]
 
 It can be your smartphone, or whatever device you use in the future (smart glasses?), it should have a stopwatch app.
 
@@ -97,7 +97,7 @@ Also try living days without a plan, just go out and serendipity can sometimes l
 [%breakable]
 == If you spend your time on others, make sure it's worth it
 
-image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile as one passes a hammer to the other on a stepladder.", width=480, align=center]
+image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile at each other while painting a wall with rollers.", width=480, align=center]
 
 Spend your time with people that have potential to grow or help you grow.
 
