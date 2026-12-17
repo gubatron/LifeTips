@@ -8,7 +8,7 @@ xref:body.asciidoc[💪 BODY] xref:mind.asciidoc[🧠 MIND] xref:money.asciidoc[
 [%breakable]
 == Time is your most expensive resource, Tomorrow is not guaranteed
 
-image::illustrations/time/time-is-your-most-expensive-resource.jpg["A man stands by a vault full of money while the last grains fall in a small hourglass.", width=560, align=center]
+image::illustrations/time/time-is-your-most-expensive-resource.jpg["A man stands by a vault full of money while the last grains fall in a small hourglass.", width=480, align=center]
 
 It is uncertain for how long you will live, today could be your last day for all you know.
 
@@ -19,28 +19,28 @@ Today can be your last day, make the most of it.
 [%breakable]
 == Carpe Diem, Carpe Noctem
 
-image::illustrations/time/carpe-diem-carpe-noctem.jpg["A woman stretches in the morning sun while her cat stays nestled in the bed.", width=560, align=center]
+image::illustrations/time/carpe-diem-carpe-noctem.jpg["A woman stretches in the morning sun while her cat stays nestled in the bed.", width=480, align=center]
 
 Squeeze every hour of the day and the night, proper sleep is also an optimization of your next day, see xref:body.asciidoc[BODY]
 
 [%breakable]
 == Figure out how you are currently spending your time
 
-image::illustrations/time/figure-out-how-you-spend-time.jpg["A man tracks his time in a notebook as his phone casts a giant shadow across the clock.", width=560, align=center]
+image::illustrations/time/figure-out-how-you-spend-time.jpg["A man tracks his time in a notebook as his phone casts a giant shadow across the clock.", width=480, align=center]
 
 Log what you've done throughout the day, use apps to measure your online activity and app usage activity.
 
 [%breakable]
 == Learn to say no 🙅
 
-image::illustrations/time/learn-to-say-no.jpg["A woman raises a polite hand to a colleague carrying a towering stack of folders.", width=560, align=center]
+image::illustrations/time/learn-to-say-no.jpg["A woman raises a polite hand to a colleague carrying a towering stack of folders.", width=480, align=center]
 
 If you have something more important to do than what they ask of you, say no. You don't know how much time you have left.
 
 [%breakable]
 == Wear a wristwatch ⌚
 
-image::illustrations/time/wear-a-wristwatch.jpg["One hiker checks a wristwatch while the other's enormous hat brim snags a backpack.", width=560, align=center]
+image::illustrations/time/wear-a-wristwatch.jpg["A hiker checks her wristwatch on a trail while another hiker walks ahead.", width=480, align=center]
 
 It can be your smartphone, or whatever device you use in the future (smart glasses?), it should have a stopwatch app.
 
@@ -49,21 +49,21 @@ Preferably a Fitbit/Fitness tracker that also tracks steps, heartrate, caloric b
 [%breakable]
 == Don't waste other people's times
 
-image::illustrations/time/dont-waste-other-peoples-time.jpg["A woman checks her watch at a café table with an empty seat and two untouched coffees.", width=560, align=center]
+image::illustrations/time/dont-waste-other-peoples-time.jpg["A woman checks her watch at a café table with an empty seat and two untouched coffees.", width=480, align=center]
 
 This is a version of the silver rule, do not do to others what you don't want done to you.
 
 [%breakable]
 == Always be on time
 
-image::illustrations/time/always-be-on-time.jpg["A man waits calmly with coffee at a bus stop while traffic and a dog chase unfold behind him.", width=560, align=center]
+image::illustrations/time/always-be-on-time.jpg["A man waits calmly with coffee at a bus stop while traffic and a dog chase unfold behind him.", width=480, align=center]
 
 Always calculate for unforeseen events and leave early if you can. This will reflect well on your xref:work.asciidoc[WORK] ethic.
 
 [%breakable]
 == Use or learn to use a calendar 📅
 
-image::illustrations/time/use-a-calendar.jpg["A student moves books and other objects from her crowded desk into a wall calendar.", width=560, align=center]
+image::illustrations/time/use-a-calendar.jpg["A student moves books and other objects from her crowded desk into a wall calendar.", width=480, align=center]
 
 There's no way you'll be able to achieve important and complex tasks in time if you don't organize your day, week, month, trimester, year.
 
@@ -76,7 +76,7 @@ If you have a partner/family/employees/team, a shared online calendar like Googl
 [%breakable]
 == Leverage checklists ☑️
 
-image::illustrations/time/use-checklists.jpg["A shopper checks her list while her cat points to its bowl and its own short list.", width=560, align=center]
+image::illustrations/time/use-checklists.jpg["A shopper checks her list while her cat points to its bowl and its own short list.", width=480, align=center]
 
 Master the use of checklists, prioritized checklists, daily checklists. Group similar tasks together in these checklists.
 
@@ -87,7 +87,7 @@ Make sure they are realistic and notice which items stay unchecked for days, wee
 [%breakable]
 == Plan things out but do not over do it
 
-image::illustrations/time/plan-without-overdoing-it.jpg["A hiker studies an unrolling map while a goat takes a path around a fallen tree.", width=560, align=center]
+image::illustrations/time/plan-without-overdoing-it.jpg["A hiker studies an unrolling map while a goat takes a path around a fallen tree.", width=480, align=center]
 
 
 At the end of the day long term plans are more like structured guesses. Be ready to adapt to the chaos of reality and pivot when it comes to long term goals, identify the riskier parts of your plan and try to have fall backs, a plan 'B', 'C' and know when to abort your plan before it's too late.
@@ -97,14 +97,14 @@ Also try living days without a plan, just go out and serendipity can sometimes l
 [%breakable]
 == If you spend your time on others, make sure it's worth it
 
-image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile as one passes a hammer to the other on a stepladder.", width=560, align=center]
+image::illustrations/time/spend-time-with-others-wisely.jpg["Two friends smile at each other while painting a wall with rollers.", width=480, align=center]
 
 Spend your time with people that have potential to grow or help you grow.
 
 [%breakable]
 == Learn how to estimate how much time you spend doing different tasks 📏
 
-image::illustrations/time/estimate-task-duration.jpg["A student checks a stopwatch as a snail crawls across a worksheet.", width=560, align=center]
+image::illustrations/time/estimate-task-duration.jpg["A student checks a stopwatch as a snail crawls across a worksheet.", width=480, align=center]
 
 Learning to estimate how long things take you will be useful for xref:moneyascii.doc[MONEY] management estimations, expenses estimation, and planning. Once again, wear a wristwatch.
 
@@ -113,14 +113,14 @@ I used to go as far as using a stop watch when solving calculus/physics/... prob
 [%breakable]
 == Assign time limits to tasks ⏱️
 
-image::illustrations/time/assign-time-limits.jpg["A little kitchen timer nudges a writer who is starting to fill a page.", width=560, align=center]
+image::illustrations/time/assign-time-limits.jpg["A little kitchen timer nudges a writer who is starting to fill a page.", width=480, align=center]
 
 Deadlines suck, but they sure as hell put pressure to get things done.
 
 [%breakable]
 == Prioritize the use of your time 🥇
 
-image::illustrations/time/prioritize-your-time.jpg["A man sets aside small stones to measure the boulder blocking a doorway.", width=560, align=center]
+image::illustrations/time/prioritize-your-time.jpg["A man sets aside small stones to measure the boulder blocking a doorway.", width=480, align=center]
 
 Try working on the hardest tasks first, then the rest will seem easy.
 
@@ -133,7 +133,7 @@ You can say, I need to do this very important task that could take me forever, I
 [%breakable]
 == Do what you love and do it often ❤️
 
-image::illustrations/time/do-what-you-love.jpg["A man plays accordion by the window while his dog howls along.", width=560, align=center]
+image::illustrations/time/do-what-you-love.jpg["A man plays accordion by the window while his dog howls along.", width=480, align=center]
 
 This is what life is about, this is what you work for, why you want to optimize your time usage, to be able to do what you love.
 Caveat: make sure that doing what you love doesn't hurt you or others
@@ -141,7 +141,7 @@ Caveat: make sure that doing what you love doesn't hurt you or others
 [%breakable]
 == Keep your things in order 🗄️
 
-image::illustrations/time/keep-things-in-order.jpg["A woman finds her keys by the door while her cat peeks out from beneath the sofa.", width=560, align=center]
+image::illustrations/time/keep-things-in-order.jpg["A woman finds her keys by the door while her cat peeks out from beneath the sofa.", width=480, align=center]
 
 Every day we need to find and use things, many are the same, our key, our wallet, our smartphones, shoes, glasses, etc.
 
@@ -152,7 +152,7 @@ If you find yourself forgetting where you keep your keys, your remote control, e
 [%breakable]
 == Keep a diary 📓
 
-image::illustrations/time/keep-a-diary.jpg["A woman smiles over her diary as the memory of herself in oversized glasses appears beside her.", width=560, align=center]
+image::illustrations/time/keep-a-diary.jpg["A woman smiles over her diary as the memory of herself in oversized glasses appears beside her.", width=480, align=center]
 
 I've been keeping a "diary" ever since I was a teenager, I started blogging before blogging was a thing. I've documented the most important moments of my life with digital pictures and video ever since I was able to.
 
@@ -168,7 +168,7 @@ I find this to be a much better practice than the very popular new year's resolu
 [%breakable]
 == Keep a daily activity journal/schedule 🗓️
 
-image::illustrations/time/keep-a-daily-activity-journal.jpg["Tiny chores march into a planner while a stray sock wanders away.", width=560, align=center]
+image::illustrations/time/keep-a-daily-activity-journal.jpg["Tiny chores march into a planner while a stray sock wanders away.", width=480, align=center]
 
 
 It's useful to not just have a daily task list that you sit down to write early in the morning when you just woke up and you're having those first sips of coffee disconnected from the internet.
@@ -180,7 +180,7 @@ You will be so productive with this habit and you will be more jealous of your t
 [%breakable]
 == Ticket based systems work well for complex projects 📝
 
-image::illustrations/time/organize-projects-with-tickets.jpg["Three coworkers separate a giant tangle of yarn with the help of a wall of task cards.", width=560, align=center]
+image::illustrations/time/organize-projects-with-tickets.jpg["Three coworkers separate a giant tangle of yarn with the help of a wall of task cards.", width=480, align=center]
 
 
 This is both a TIME and xref:work.asciidoc[WORK] tip. Good time management helps in every other aspect of life.
@@ -194,7 +194,7 @@ They can also be added to a board that groups tickets by columns representing th
 [%breakable]
 == Give today one main priority
 
-image::illustrations/time/give-today-one-main-priority.jpg["An engineer files a new idea in a drawer while finishing a model rocket.", width=560, align=center]
+image::illustrations/time/give-today-one-main-priority.jpg["An engineer files a new idea in a drawer while finishing a model rocket.", width=480, align=center]
 
 A good idea does not automatically deserve today's attention. When I am trying to finish a release, another product idea can wait even if I am excited about it.
 
